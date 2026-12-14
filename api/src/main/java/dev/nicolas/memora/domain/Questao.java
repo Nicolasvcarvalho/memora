@@ -24,7 +24,7 @@ public class Questao {
             throw new IllegalArgumentException("O índice da alternativa correta está fora do intervalo");
         }
         this.enunciado = enunciado;
-        this.alternativas = alternativas;
+        this.alternativas = List.copyOf(alternativas);
         this.indiceCorreto = indiceCorreto;
     }
 
