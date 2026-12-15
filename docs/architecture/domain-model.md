@@ -9,7 +9,7 @@ Modelo conceitual e lógico. O modelo físico (tabelas) é definido na camada de
 | Aluno | id, nome | nome não vazio |
 | Material | id, alunoId, nomeArquivo, texto, enviadoEm | texto não vazio; pertence a um aluno |
 | Topico | id, nome | nome não vazio; nome único após normalização (minúsculas, sem espaços extras) |
-| Questao | id, materialId, topicoId, enunciado, alternativas, indiceCorreto | de 2 a 5 alternativas com texto não vazio; exatamente uma correta; índice dentro do intervalo |
+| Questao | id, materialId, topicoId, enunciado, alternativas, indiceCorreto | enunciado não vazio; de 2 a 5 alternativas com texto não vazio; exatamente uma correta; índice dentro do intervalo|
 | Resposta | id, alunoId, questaoId, alternativaEscolhida, correta, respondidaEm | alternativa dentro do intervalo; `correta` é calculada pelo sistema a partir do gabarito, nunca recebida do cliente |
 
 ## Objetos de valor
