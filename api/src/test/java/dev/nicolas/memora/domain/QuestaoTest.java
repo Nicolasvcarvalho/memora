@@ -37,4 +37,9 @@ public class QuestaoTest {
     void naoPermiteIndiceCorretoForaDoIntervalo() {
         assertThatThrownBy(() -> new Questao("Enunciado", List.of("a", "b"), 2)).isInstanceOf(IllegalArgumentException.class);
     }
+
+    @Test
+    void naoPermiteEnunciadoVazio() {
+        assertThatThrownBy(() -> new Questao("  ", List.of("a", "b"), 1)).isInstanceOf(IllegalArgumentException.class);
+    }
 }

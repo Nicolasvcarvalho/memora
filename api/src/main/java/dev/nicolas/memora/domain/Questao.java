@@ -23,6 +23,9 @@ public class Questao {
         if (indiceCorreto < 0 || indiceCorreto >= alternativas.size()) {
             throw new IllegalArgumentException("O índice da alternativa correta está fora do intervalo");
         }
+        if (enunciado == null || enunciado.isBlank()) {
+            throw new IllegalArgumentException("O enunciado não pode estar vazio");
+        }
         this.enunciado = enunciado;
         this.alternativas = List.copyOf(alternativas);
         this.indiceCorreto = indiceCorreto;
